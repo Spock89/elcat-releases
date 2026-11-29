@@ -1,0 +1,34 @@
+# Ruční kontrola, že soukromý zdroj jde přeložit (bez vydání).
+name: Kontrola překladu
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Commit nebo větev zdroje"
+        required: true
+        default: "main"
+
+permissions:
+  contents: read
+
+jobs:
+  preklad:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Spock89/elcat
+          token: ${{ secrets.SOURCE_TOKEN }}
+          ref: ${{ inputs.ref }}
+          path: src
+      - name: Přeložit (Debug, jen aktivní architektura)
+        working-directory: src
+        run: |
+          set -o pipefail
+          xcodebuild -project ELCAT.xcodeproj -scheme ELCAT -configuration Debug \
+            -destination 'generic/platform=macOS' -derivedDataPath build \
+            CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY="-" DEVELOPMENT_TEAM="" \
+            build 2>&1 | tee build.log | grep -E "error:|warning: .*(SSTVViewModel|SSTVVIS|SSTVLineDecoder|SSTVDecoderCore)|BUILD (SUCCEEDED|FAILED)" || true
+          grep -q "BUILD SUCCEEDED" build.log
