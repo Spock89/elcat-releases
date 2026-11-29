@@ -19,7 +19,7 @@ on:
         default: "1"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   test:
@@ -59,8 +59,13 @@ jobs:
             [ "$t" = out/souhrn.txt ] && continue
             echo "=== $t"; grep -E "KOTVA|ZÁVĚR|VELKÁ|ZÁCHRANA|VZDÁVÁM|# HOTOVO|# mód" "$t" || true
           done
-      - uses: actions/upload-artifact@v4
-        with:
-          name: obrazky
-          path: out/*.png
-          retention-days: 1
+      - name: Obrázky do větve sstv-vysledky
+        run: |
+          cd out
+          git init -q
+          git checkout -q -b sstv-vysledky
+          git config user.name "sstv-test"
+          git config user.email "sstv-test@users.noreply.github.com"
+          git add -A
+          git commit -qm "Výsledky ${{ inputs.ref }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" sstv-vysledky
