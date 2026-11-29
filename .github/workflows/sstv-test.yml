@@ -59,3 +59,8 @@ jobs:
             [ "$t" = out/souhrn.txt ] && continue
             echo "=== $t"; grep -E "KOTVA|ZÁVĚR|VELKÁ|ZÁCHRANA|VZDÁVÁM|# HOTOVO|# mód" "$t" || true
           done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: obrazky
+          path: out/*.png
+          retention-days: 1
