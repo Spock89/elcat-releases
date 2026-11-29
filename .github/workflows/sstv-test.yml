@@ -51,7 +51,10 @@ jobs:
           done
           xcrun swiftc -O -swift-version 5 -o dec src/nastroje/sstvtest/main.swift $LIST
           mkdir -p out
-          ./dec out data/${SLOZKA}/*.wav 2>&1 | grep -v "^20[0-9][0-9]-" | tee out/souhrn.txt
+          ./dec out data/${SLOZKA}/*.wav > out/souhrn.txt 2> out/nslog.txt || true
+          cat out/souhrn.txt
+          echo "=== NSLog (VIS a přepínání)"
+          sed -E 's/^[0-9-]+ [0-9:.]+ [^ ]+ //' out/nslog.txt | grep -E "VIS|hlavič|přepín|rytm|zahoz|vzdáv" | head -200 || true
           for t in out/*.txt; do
             [ "$t" = out/souhrn.txt ] && continue
             echo "=== $t"; grep -E "KOTVA|ZÁVĚR|VELKÁ|ZÁCHRANA|VZDÁVÁM|# HOTOVO|# mód" "$t" || true
