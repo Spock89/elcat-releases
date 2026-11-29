@@ -1,0 +1,58 @@
+# Ruční test dekodéru SSTV: přeloží sstvtest ze soukromého zdroje
+# a projede jím nahrávky z jeho větve testdata. Výstup jen jako text.
+name: SSTV test
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Commit nebo větev zdroje"
+        required: true
+        default: "main"
+      slozka:
+        description: "Složka ve větvi testdata (prázdné = kořen)"
+        required: false
+        default: "kontinualni"
+      kontinualni:
+        description: "Po dokončeném obrazu resetovat a hledat další (1/0)"
+        required: false
+        default: "1"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Spock89/elcat
+          token: ${{ secrets.SOURCE_TOKEN }}
+          ref: ${{ inputs.ref }}
+          path: src
+      - uses: actions/checkout@v4
+        with:
+          repository: Spock89/elcat
+          token: ${{ secrets.SOURCE_TOKEN }}
+          ref: testdata
+          path: data
+      - name: Přeložit a projet
+        env:
+          KONTINUALNI: ${{ inputs.kontinualni }}
+          SLOZKA: ${{ inputs.slozka }}
+        run: |
+          set -e
+          SOUBORY="SSTVDecoderCore SSTVLineDecoder SSTVDSP SSTVVIS SSTVSyncFFT SSTVMode SSTVModeLibrary SSTVFskId SSTVCwId SSTVConcurrency ClockCalibration Profiler"
+          LIST=""
+          for f in $SOUBORY; do
+            [ -f "src/RigKitDemo/$f.swift" ] && LIST="$LIST src/RigKitDemo/$f.swift"
+          done
+          xcrun swiftc -O -swift-version 5 -o dec src/nastroje/sstvtest/main.swift $LIST
+          mkdir -p out
+          ./dec out data/${SLOZKA}/*.wav 2>&1 | grep -v "^20[0-9][0-9]-" | tee out/souhrn.txt
+          for t in out/*.txt; do
+            [ "$t" = out/souhrn.txt ] && continue
+            echo "=== $t"; grep -E "KOTVA|ZÁVĚR|VELKÁ|ZÁCHRANA|VZDÁVÁM|# HOTOVO|# mód" "$t" || true
+          done
