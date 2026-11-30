@@ -1,5 +1,6 @@
-# Ruční test vzdáleného ovládání: obě strany (slave se simulátorem rádia
-# a master) v jednom procesu po TCP na 127.0.0.1. Bez UI.
+# Ruční test vzdáleného ovládání: aplikace spuštěná s --remote-selftest
+# pustí v jednom procesu obě strany (slave se simulátorem rádia a master)
+# po TCP na 127.0.0.1, bez oken, a skončí.
 name: Test vzdáleného ovládání
 
 on:
@@ -24,11 +25,20 @@ jobs:
           token: ${{ secrets.SOURCE_TOKEN }}
           ref: ${{ inputs.ref }}
           path: src
-      - name: Přeložit a spustit
+      - name: Přeložit
+        working-directory: src
         run: |
-          set -e
-          cd src
-          FILES=$(ls RigKitDemo/*.swift | grep -v RigKitDemoApp.swift)
-          xcrun swiftc -parse-as-library -swift-version 5 -Onone -o remotetest nastroje/remotetest/main.swift $FILES 2>&1 | grep -E "error" || true
-          test -x remotetest
-          ./remotetest 2>&1 | grep -vE "^20[0-9]{2}-[0-9]{2}-[0-9]{2} " | tail -150
+          set -o pipefail
+          xcodebuild -project ELCAT.xcodeproj -scheme ELCAT -configuration Debug \
+            -destination 'generic/platform=macOS' -derivedDataPath build \
+            CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY="-" DEVELOPMENT_TEAM="" \
+            build 2>&1 | tee build.log | grep -E "error:|BUILD (SUCCEEDED|FAILED)" || true
+          grep -q "BUILD SUCCEEDED" build.log
+      - name: Spustit test
+        working-directory: src
+        run: |
+          APP=build/Build/Products/Debug/ELCAT.app/Contents/MacOS/ELCAT
+          "$APP" --remote-selftest > out.txt 2> err.txt; echo "kód $?"
+          cat out.txt | tail -200
+          echo "=== stderr (výběr)"
+          grep -E "Master|Slave|Client|Server|Listener|Recv|auth" err.txt | tail -80 || true
