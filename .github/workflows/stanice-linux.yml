@@ -1,0 +1,40 @@
+# Ověření ELCAT stanice pro Raspberry Pi: přeloží program ze soukromého
+# zdroje na linuxovém ARM64 (stejná architektura jako Pi Zero 2 W s 64bitovým
+# systémem), spustí ho se simulátorem rádia a vypíše velikost a závislosti.
+name: Stanice Linux
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Commit nebo větev zdroje"
+        required: true
+        default: "main"
+
+jobs:
+  arm64:
+    runs-on: ubuntu-24.04-arm
+    # Ubuntu 22.04 (glibc 2.35) — výsledek poběží i na Raspberry Pi OS
+    # bookworm (glibc 2.36).
+    container: swift:6.1-jammy
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Spock89/elcat
+          token: ${{ secrets.SOURCE_TOKEN }}
+          ref: ${{ inputs.ref }}
+          path: src
+      - name: Přeložit
+        run: |
+          cd src/stanice
+          swift --version
+          swift build -c release --static-swift-stdlib 2>&1 | grep -v "^\[" | tail -150
+      - name: Spustit se simulátorem
+        run: |
+          cd src/stanice
+          B=.build/release/elcat-stanice
+          ls -la $B
+          strip -o /tmp/elcat-stanice $B && ls -la /tmp/elcat-stanice
+          ldd $B || true
+          /usr/bin/time -v $B --radio sim --sekund 5 2>&1 | grep -E "kmitočet|stav|ELCAT|konec|Maximum resident|Elapsed" || true
