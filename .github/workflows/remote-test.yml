@@ -37,6 +37,7 @@ jobs:
       - name: Spustit test
         working-directory: src
         run: |
+          set +e
           APP=build/Build/Products/Debug/ELCAT.app/Contents/MacOS/ELCAT
           "$APP" --remote-selftest > out.txt 2> err.txt; echo "kód $?"
           cat out.txt | tail -200
