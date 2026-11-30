@@ -37,4 +37,9 @@ jobs:
           ls -la $B
           strip -o /tmp/elcat-stanice $B && ls -la /tmp/elcat-stanice
           ldd $B || true
-          /usr/bin/time -v $B --radio sim --sekund 5 2>&1 | grep -E "kmitočet|stav|ELCAT|konec|Maximum resident|Elapsed" || true
+          $B --radio sim --sekund 6 > out.txt 2>&1 &
+          P=$!
+          sleep 4
+          echo "Paměť (RSS) za běhu:"; grep -E "VmRSS|VmHWM" /proc/$P/status || true
+          wait $P; echo "kód $?"
+          cat out.txt
