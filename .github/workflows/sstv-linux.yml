@@ -1,0 +1,67 @@
+# Dekodér SSTV na linuxovém ARM64 (jako Raspberry Pi Zero 2 W): přeloží
+# sstvtest se sdílenými soubory dekodéru a linuxovou náhradou Accelerate,
+# projede nahrávky z větve testdata a změří rychlost proti reálnému času.
+# Obrázky do větve sstv-vysledky-linux (porovnání s Macem: sstv-vysledky).
+name: SSTV Linux
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Commit nebo větev zdroje"
+        required: true
+        default: "main"
+      slozka:
+        description: "Složka ve větvi testdata (prázdné = kořen)"
+        required: false
+        default: "kontinualni"
+
+permissions:
+  contents: write
+
+jobs:
+  arm64:
+    runs-on: ubuntu-24.04-arm
+    container: swift:6.1-jammy
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Spock89/elcat
+          token: ${{ secrets.SOURCE_TOKEN }}
+          ref: ${{ inputs.ref }}
+          path: src
+      - uses: actions/checkout@v4
+        with:
+          repository: Spock89/elcat
+          token: ${{ secrets.SOURCE_TOKEN }}
+          ref: testdata
+          path: data
+      - name: Přeložit a projet
+        env:
+          KONTINUALNI: "1"
+          SLOZKA: ${{ inputs.slozka }}
+        run: |
+          set -e
+          mkdir -p b
+          for f in SSTVDecoderCore SSTVLineDecoder SSTVDSP SSTVVIS SSTVSyncFFT SSTVMode SSTVModeLibrary SSTVFskId SSTVCwId SSTVConcurrency ClockCalibration Profiler; do
+            [ -f "src/RigKitDemo/$f.swift" ] && sed '/^import Accelerate$/d' "src/RigKitDemo/$f.swift" > "b/$f.swift"
+          done
+          cp src/stanice/Sources/Accelerate/Accelerate.swift b/AccelerateLinux.swift
+          cp src/nastroje/sstvtest/main.swift b/main.swift
+          swiftc -O -swift-version 5 -o dec b/*.swift 2>&1 | grep -E "error|warning: unre" | head -60 || true
+          test -x dec
+          echo "CPU: $(grep -m1 -i 'model name\|CPU part' /proc/cpuinfo || true) · jader $(nproc)"
+          mkdir -p out
+          ./dec out data/${SLOZKA}/*.wav > out/souhrn.txt 2> out/nslog.txt || true
+          cat out/souhrn.txt
+      - name: Obrázky do větve sstv-vysledky-linux
+        run: |
+          cd out
+          git init -q
+          git checkout -q -b sstv-vysledky-linux
+          git config user.name "sstv-test"
+          git config user.email "sstv-test@users.noreply.github.com"
+          git add -A
+          git commit -qm "Výsledky Linux ${{ inputs.ref }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" sstv-vysledky-linux
