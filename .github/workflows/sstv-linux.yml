@@ -44,7 +44,7 @@ jobs:
         run: |
           set -e
           mkdir -p b
-          for f in SSTVDecoderCore SSTVLineDecoder SSTVDSP SSTVVIS SSTVSyncFFT SSTVMode SSTVModeLibrary SSTVFskId SSTVCwId SSTVConcurrency ClockCalibration Profiler; do
+          for f in SSTVDecoderCore SSTVLineDecoder SSTVDSP SSTVVIS SSTVSyncFFT SSTVMode SSTVModeLibrary SSTVFskId SSTVCwId SSTVConcurrency Profiler; do
             [ -f "src/RigKitDemo/$f.swift" ] && sed '/^import Accelerate$/d' "src/RigKitDemo/$f.swift" > "b/$f.swift"
           done
           cp src/stanice/Sources/Accelerate/Accelerate.swift b/AccelerateLinux.swift
