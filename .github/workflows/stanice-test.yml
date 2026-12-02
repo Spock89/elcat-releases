@@ -1,0 +1,54 @@
+# Test ELCAT ↔ ELCAT stanice: na macOS přeloží stanici (swift build, bez ALSA
+# → testovací tón) i aplikaci, spustí stanici se simulátorem rádia a nechá
+# ELCAT, aby se k ní připojil jako dva klienti najednou.
+name: Stanice test
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Commit nebo větev zdroje"
+        required: true
+        default: "main"
+
+jobs:
+  test:
+    runs-on: macos-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Spock89/elcat
+          token: ${{ secrets.SOURCE_TOKEN }}
+          ref: ${{ inputs.ref }}
+          path: src
+      - name: Přeložit stanici
+        working-directory: src/stanice
+        run: swift build -c release 2>&1 | grep -E "error:|Compiling|Build complete" | tail -40
+      - name: Přeložit ELCAT
+        working-directory: src
+        run: |
+          set -o pipefail
+          xcodebuild -project ELCAT.xcodeproj -scheme ELCAT -configuration Debug \
+            -destination 'generic/platform=macOS' -derivedDataPath build \
+            CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY="-" DEVELOPMENT_TEAM="" \
+            build 2>&1 | tee build.log | grep -E "error:|BUILD (SUCCEEDED|FAILED)" || true
+          grep -q "BUILD SUCCEEDED" build.log
+      - name: Spustit stanici a test
+        working-directory: src
+        run: |
+          set +e
+          stanice/.build/release/elcat-stanice --radio sim --test-ton --tcp-port 49702 --heslo test123 \
+            --data /tmp/elcat-data --sekund 220 > stanice.txt 2>&1 &
+          SP=$!
+          sleep 2
+          APP=build/Build/Products/Debug/ELCAT.app/Contents/MacOS/ELCAT
+          "$APP" --remote-selftest-stanice 127.0.0.1:49702 test123 > out.txt 2> err.txt; K=$?
+          echo "kód testu $K"
+          cat out.txt | grep "TEST:"
+          echo "=== výpis stanice"
+          kill $SP 2>/dev/null; sleep 1
+          cat stanice.txt | tail -80
+          echo "=== stderr aplikace (výběr)"
+          grep -E "Master|Client|Recv|auth|Heartbeat" err.txt | tail -40 || true
+          exit $K
