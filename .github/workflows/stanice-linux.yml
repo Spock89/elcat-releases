@@ -25,6 +25,12 @@ jobs:
           token: ${{ secrets.SOURCE_TOKEN }}
           ref: ${{ inputs.ref }}
           path: src
+      - uses: actions/checkout@v4
+        with:
+          repository: Spock89/elcat
+          token: ${{ secrets.SOURCE_TOKEN }}
+          ref: testdata
+          path: data
       - name: Přeložit
         run: |
           apt-get update -qq && apt-get install -y -qq libasound2-dev pkg-config > /dev/null
@@ -44,6 +50,11 @@ jobs:
           echo "Paměť (RSS) za běhu:"; grep -E "VmRSS|VmHWM" /proc/$P/status || true
           wait $P; echo "kód $?"
           cat out.txt
+          echo "=== dekodéry na stanici: nahrávka se dvěma obrazy"
+          W=$(ls ../../data/kontinualni/k2*.wav | head -1)
+          timeout 120 $B --radio sim --test-wav "$W" --data /tmp/elcat-wav --sekund 60 2>&1 | grep -E "📷|🎙|🗂|⚠" || true
+          ls -la /tmp/elcat-wav/sstv/ || true
+          cat /tmp/elcat-wav/sstv/posledni.json || true
       - name: Zabalit pro Raspberry Pi
         run: |
           mkdir -p balik/elcat-stanice
