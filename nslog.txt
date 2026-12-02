@@ -1,0 +1,566 @@
+2026-12-02 23:12:23.332 dec[1670:8319] 📷 [VIS] přijat kód 60 (13 z 13 hlasů, druhý 0), jistota tónů -1.00, offset -4 Hz
+2026-12-02 23:12:23.332 dec[1670:8319] 📺 [SSTV] filtr 750 Hz
+2026-12-02 23:12:23.332 dec[1670:8319] 📺 [SSTV] leader: rozptyl 47 Hz, kolísání 1.7× → filtr 750 Hz
+2026-12-02 23:12:23.332 dec[1670:8319] 📷 [mřížka] START Scottie 1 (256 řádků, řádek 428.22 ms), kotva VIS/sync na 11.993 s
+2026-12-02 23:12:23.340 dec[1670:8319] 📷 [mřížka] Scottie 1: kotva z 13 synců, posun +1.88 ms, shoda 1.00, řádek byl 12 → překresluji
+2026-12-02 23:12:23.350 dec[1670:8319] 📷 [rytmus] mód Scottie 1 sedí (24 z 24 rozestupů)
+2026-12-02 23:12:23.619 dec[1670:8319] 📷 [mřížka] Scottie 1: závěrečná mřížka z 249 synců, perioda 428.2834 ms → překresluji
+2026-12-02 23:12:23.642 dec[1670:8319] 📷 [mřížka] Scottie 1 hotovo: řádků 256, perioda 428.2834 ms (nominál 428.2200, odchylka +0.0148 %), bodů ve fitu 242, synců 288, velkých oprav 0
+2026-12-02 23:12:23.856 dec[1670:8326] 📷 [FSK ID] EA2AFL (LSB napřed)
+2026-12-02 23:12:24.229 dec[1670:8319] 📷 [VIS] přijat kód 60 (12 z 13 hlasů, druhý 0), jistota tónů 0.93, offset +9 Hz
+2026-12-02 23:12:24.229 dec[1670:8319] 📺 [SSTV] leader: rozptyl 111 Hz, kolísání 2.5× → filtr 750 Hz
+2026-12-02 23:12:24.229 dec[1670:8319] 📷 [mřížka] START Scottie 1 (256 řádků, řádek 428.22 ms), kotva VIS/sync na 132.780 s
+2026-12-02 23:12:24.241 dec[1670:8319] 📷 [mřížka] Scottie 1 hotovo: řádků 18, perioda 428.2200 ms (nominál 428.2200, odchylka +0.0000 %), bodů ve fitu 0, synců 11, velkých oprav 0
+2026-12-02 23:12:24.451 dec[1670:8319] 📷 [VIS] přijat kód 60 (13 z 13 hlasů, druhý 0), jistota tónů -1.00, offset +4 Hz
+2026-12-02 23:12:24.452 dec[1670:8319] 📺 [SSTV] filtr 750 Hz
+2026-12-02 23:12:24.452 dec[1670:8319] 📺 [SSTV] leader: rozptyl 33 Hz, kolísání 1.7× → filtr 750 Hz
+2026-12-02 23:12:24.452 dec[1670:8319] 📷 [mřížka] START Scottie 1 (256 řádků, řádek 428.22 ms), kotva VIS/sync na 11.998 s
+2026-12-02 23:12:24.458 dec[1670:8319] 📷 [mřížka] Scottie 1: kotva z 14 synců, posun -0.41 ms, shoda 1.00, řádek byl 13 → překresluji
+2026-12-02 23:12:24.463 dec[1670:8319] 📷 [mřížka] Scottie 1: oprava +4.31 ms na řádku 20 POTLAČENA (nakresleno 8.6 s, oprav 0)
+2026-12-02 23:12:24.465 dec[1670:8319] 📷 [rytmus] mód Scottie 1 sedí (24 z 24 rozestupů)
+2026-12-02 23:12:24.465 dec[1670:8319] 📷 [mřížka] Scottie 1: velká oprava fáze #1 na řádku 25, posun +5.82 ms (+13 px) → překresluji
+2026-12-02 23:12:24.681 dec[1670:8319] 📷 [mřížka] Scottie 1: závěrečná mřížka z 237 synců, perioda 428.2193 ms → překresluji
+2026-12-02 23:12:24.698 dec[1670:8319] 📷 [mřížka] Scottie 1 hotovo: řádků 256, perioda 428.2193 ms (nominál 428.2200, odchylka -0.0002 %), bodů ve fitu 243, synců 276, velkých oprav 1
+2026-12-02 23:12:25.014 dec[1670:8326] 📷 [FSK ID] G4VRT (LSB napřed)
+2026-12-02 23:12:25.125 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.133 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.139 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.141 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.147 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.148 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.150 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.151 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.152 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.152 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.153 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.154 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.160 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.161 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.162 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.163 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.163 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.164 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.165 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.166 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.167 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:25.172 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.174 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.175 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.175 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.176 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.177 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.178 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.178 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.179 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.180 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.58 < 0.70
+2026-12-02 23:12:25.180 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.181 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:25.182 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:25.187 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.188 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.190 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.191 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.191 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.192 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.193 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.194 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.194 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.195 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.196 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.197 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.58 < 0.70
+2026-12-02 23:12:25.197 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.198 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.62 < 0.70
+2026-12-02 23:12:25.199 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:25.200 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:25.201 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.66 < 0.70
+2026-12-02 23:12:25.209 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.210 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.211 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.212 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.213 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.213 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.214 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.215 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.216 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.217 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.218 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.219 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.220 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:25.221 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:25.222 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:25.222 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:25.228 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.229 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.230 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.230 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.231 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.232 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.233 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.233 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.234 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:25.235 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:25.236 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:25.237 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.60 < 0.70
+2026-12-02 23:12:25.242 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.243 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.244 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.245 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.246 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.246 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.247 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.248 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.249 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.250 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.58 < 0.70
+2026-12-02 23:12:25.251 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.251 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:25.252 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:25.253 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.66 < 0.70
+2026-12-02 23:12:25.258 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.259 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.260 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.261 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.262 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.263 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.264 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.264 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.265 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.266 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.267 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.267 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.268 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.62 < 0.70
+2026-12-02 23:12:25.269 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:25.270 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:25.271 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.66 < 0.70
+2026-12-02 23:12:25.276 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.278 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.279 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.280 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.280 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.281 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.282 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.282 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.283 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.284 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.285 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.286 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.64 < 0.70
+2026-12-02 23:12:25.286 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:25.287 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.66 < 0.70
+2026-12-02 23:12:25.288 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.34 < 0.70
+2026-12-02 23:12:25.292 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.294 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.295 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.295 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.296 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.297 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.297 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.298 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.299 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.299 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.300 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:25.301 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:25.302 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.62 < 0.70
+2026-12-02 23:12:25.306 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.307 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.308 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.309 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.310 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.311 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.311 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.312 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.313 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.314 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.314 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.315 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.316 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:25.317 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:25.318 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:25.318 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.66 < 0.70
+2026-12-02 23:12:25.323 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.324 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.326 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.326 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.327 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.328 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.329 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.329 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.330 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.331 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.332 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.58 < 0.70
+2026-12-02 23:12:25.332 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.333 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.62 < 0.70
+2026-12-02 23:12:25.334 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:25.335 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:25.336 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:25.342 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.343 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.344 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.344 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.345 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.346 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.347 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.347 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.348 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:25.349 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.65 < 0.70
+2026-12-02 23:12:25.350 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:25.351 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:25.351 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.43 < 0.70
+2026-12-02 23:12:25.356 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.357 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.358 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.359 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.360 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.360 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.361 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.362 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.363 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.363 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.58 < 0.70
+2026-12-02 23:12:25.364 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.365 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.68 < 0.70
+2026-12-02 23:12:25.366 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.62 < 0.70
+2026-12-02 23:12:25.370 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.372 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.373 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.374 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.374 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.375 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.376 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.377 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.378 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.378 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.379 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.58 < 0.70
+2026-12-02 23:12:25.380 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.381 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.62 < 0.70
+2026-12-02 23:12:25.382 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:25.382 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:25.383 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.66 < 0.70
+2026-12-02 23:12:25.389 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.389 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.390 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.391 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.392 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.392 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.393 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.394 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.395 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.395 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.397 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:25.398 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:25.398 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:25.399 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:25.405 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.406 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.406 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.407 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.408 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.409 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.410 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.410 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:25.411 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:25.412 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:25.413 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:25.414 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.60 < 0.70
+2026-12-02 23:12:25.419 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.419 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.58 < 0.70
+2026-12-02 23:12:25.420 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:25.421 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:25.422 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:25.423 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.66 < 0.70
+2026-12-02 23:12:25.427 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:25.428 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:25.429 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.66 < 0.70
+2026-12-02 23:12:25.782 dec[1670:8319] 📷 [VIS] přijat kód 60 (13 z 13 hlasů, druhý 0), jistota tónů -1.00, offset +4 Hz
+2026-12-02 23:12:25.782 dec[1670:8319] 📺 [SSTV] leader: rozptyl 41 Hz, kolísání 2.0× → filtr 750 Hz
+2026-12-02 23:12:25.782 dec[1670:8319] 📷 [mřížka] START Scottie 1 (256 řádků, řádek 428.22 ms), kotva VIS/sync na 149.697 s
+2026-12-02 23:12:25.788 dec[1670:8319] 📷 [mřížka] Scottie 1: kotva z 14 synců, posun -0.23 ms, shoda 1.00, řádek byl 13 → překresluji
+2026-12-02 23:12:25.795 dec[1670:8319] 📷 [rytmus] mód Scottie 1 sedí (24 z 24 rozestupů)
+2026-12-02 23:12:25.938 dec[1670:8319] 📷 [mřížka] Scottie 1: oprava +5.01 ms na řádku 193 POTLAČENA (nakresleno 82.7 s, oprav 0)
+2026-12-02 23:12:25.939 dec[1670:8319] 📷 [mřížka] Scottie 1: posun vpřed #1 na řádku 195 o +5.08 ms (+12 px) — zbytek obrazu se srovná
+2026-12-02 23:12:26.003 dec[1670:8319] 📷 [mřížka] Scottie 1: závěrečná mřížka z 168 synců, perioda 428.2594 ms → překresluji
+2026-12-02 23:12:26.018 dec[1670:8319] 📷 [mřížka] Scottie 1 hotovo: řádků 256, perioda 428.2594 ms (nominál 428.2200, odchylka +0.0092 %), bodů ve fitu 241, synců 324, velkých oprav 0
+2026-12-02 23:12:26.825 dec[1670:8326] 📷 [FSK ID] G4VRT (LSB napřed)
+2026-12-02 23:12:27.796 dec[1670:8319] 📷 [VIS] přijat kód 60 (13 z 13 hlasů, druhý 0), jistota tónů -1.00, offset +4 Hz
+2026-12-02 23:12:27.796 dec[1670:8319] 📺 [SSTV] filtr 750 Hz
+2026-12-02 23:12:27.796 dec[1670:8319] 📺 [SSTV] leader: rozptyl 33 Hz, kolísání 1.7× → filtr 750 Hz
+2026-12-02 23:12:27.796 dec[1670:8319] 📷 [mřížka] START Scottie 1 (256 řádků, řádek 428.22 ms), kotva VIS/sync na 11.998 s
+2026-12-02 23:12:27.810 dec[1670:8319] 📷 [mřížka] Scottie 1: kotva z 14 synců, posun -0.41 ms, shoda 1.00, řádek byl 13 → překresluji
+2026-12-02 23:12:27.826 dec[1670:8319] 📷 [mřížka] Scottie 1: oprava +4.31 ms na řádku 20 POTLAČENA (nakresleno 8.6 s, oprav 0)
+2026-12-02 23:12:27.829 dec[1670:8319] 📷 [rytmus] mód Scottie 1 sedí (24 z 24 rozestupů)
+2026-12-02 23:12:27.830 dec[1670:8319] 📷 [mřížka] Scottie 1: velká oprava fáze #1 na řádku 25, posun +5.82 ms (+13 px) → překresluji
+2026-12-02 23:12:28.093 dec[1670:8319] 📷 [mřížka] Scottie 1: závěrečná mřížka z 237 synců, perioda 428.2193 ms → překresluji
+2026-12-02 23:12:28.108 dec[1670:8319] 📷 [mřížka] Scottie 1 hotovo: řádků 256, perioda 428.2193 ms (nominál 428.2200, odchylka -0.0002 %), bodů ve fitu 243, synců 276, velkých oprav 1
+2026-12-02 23:12:28.525 dec[1670:8326] 📷 [FSK ID] G4VRT (LSB napřed)
+2026-12-02 23:12:28.680 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.696 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.707 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.708 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.718 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.720 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.722 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.723 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.724 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.725 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.725 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.727 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.738 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.738 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.739 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.741 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.743 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.744 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.744 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.745 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.746 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:28.756 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.760 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.761 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.762 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.763 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.764 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.764 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.765 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.766 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.768 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.58 < 0.70
+2026-12-02 23:12:28.769 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.770 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:28.771 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:28.776 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.779 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.781 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.781 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.782 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.783 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.784 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.784 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.785 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.786 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.786 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.787 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.58 < 0.70
+2026-12-02 23:12:28.788 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.789 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.62 < 0.70
+2026-12-02 23:12:28.790 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:28.791 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:28.791 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.66 < 0.70
+2026-12-02 23:12:28.800 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.805 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.807 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.808 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.810 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.811 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.812 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.812 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.815 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.816 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.818 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.819 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.821 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:28.822 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:28.823 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:28.825 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:28.835 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.837 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.838 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.841 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.841 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.843 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.845 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.846 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.847 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:28.848 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:28.849 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:28.849 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.60 < 0.70
+2026-12-02 23:12:28.854 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.856 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.857 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.857 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.858 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.859 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.860 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.861 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.861 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.862 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.58 < 0.70
+2026-12-02 23:12:28.863 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.864 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:28.865 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:28.866 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.66 < 0.70
+2026-12-02 23:12:28.871 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.872 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.874 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.875 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.875 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.876 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.877 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.878 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.878 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.879 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.880 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.881 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.882 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.62 < 0.70
+2026-12-02 23:12:28.883 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:28.883 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:28.884 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.66 < 0.70
+2026-12-02 23:12:28.891 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.897 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.897 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.898 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.899 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.900 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.901 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.906 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.906 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.910 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.912 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.915 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.64 < 0.70
+2026-12-02 23:12:28.917 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:28.921 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.66 < 0.70
+2026-12-02 23:12:28.922 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.34 < 0.70
+2026-12-02 23:12:28.928 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.931 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.932 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.932 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.933 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.934 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.935 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.936 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.937 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.939 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.940 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:28.941 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:28.942 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.62 < 0.70
+2026-12-02 23:12:28.952 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.957 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.960 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.962 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.964 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.966 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.967 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.968 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.969 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.969 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.971 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.973 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.974 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:28.977 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:28.980 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:28.981 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.66 < 0.70
+2026-12-02 23:12:28.991 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.993 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.996 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:28.997 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:28.999 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.000 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.001 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.003 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.004 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.005 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.005 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.58 < 0.70
+2026-12-02 23:12:29.007 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:29.009 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.62 < 0.70
+2026-12-02 23:12:29.011 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:29.012 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:29.013 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:29.020 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.021 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:29.022 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.023 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.024 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.026 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.028 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.029 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:29.030 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:29.031 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.65 < 0.70
+2026-12-02 23:12:29.032 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:29.034 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:29.036 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.43 < 0.70
+2026-12-02 23:12:29.044 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:29.047 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.049 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.051 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.052 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.054 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.055 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.057 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.058 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.059 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.58 < 0.70
+2026-12-02 23:12:29.061 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.063 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.68 < 0.70
+2026-12-02 23:12:29.064 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.62 < 0.70
+2026-12-02 23:12:29.070 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:29.072 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.073 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.074 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.075 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:29.077 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.078 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.080 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.081 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.082 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.084 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.58 < 0.70
+2026-12-02 23:12:29.085 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.086 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.62 < 0.70
+2026-12-02 23:12:29.087 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:29.088 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:29.089 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.66 < 0.70
+2026-12-02 23:12:29.095 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.097 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.098 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:29.099 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.100 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.101 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.102 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.104 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.105 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.106 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:29.108 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:29.109 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:29.109 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:29.110 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:29.117 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.118 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:29.119 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.119 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.120 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.121 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.123 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.124 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.56 < 0.70
+2026-12-02 23:12:29.125 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:29.127 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:29.128 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.67 < 0.70
+2026-12-02 23:12:29.129 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.60 < 0.70
+2026-12-02 23:12:29.134 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.135 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.58 < 0.70
+2026-12-02 23:12:29.136 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.57 < 0.70
+2026-12-02 23:12:29.137 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.61 < 0.70
+2026-12-02 23:12:29.138 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:29.138 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.66 < 0.70
+2026-12-02 23:12:29.143 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.63 < 0.70
+2026-12-02 23:12:29.144 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.69 < 0.70
+2026-12-02 23:12:29.145 dec[1670:8319] 📷 [VIS] hlavička zamítnuta — jistota tónů 0.66 < 0.70
+2026-12-02 23:12:29.235 dec[1670:8319] 📷 [VIS] přijat kód 60 (9 z 13 hlasů, druhý 0), jistota tónů 0.95, offset +2 Hz
+2026-12-02 23:12:29.235 dec[1670:8319] 📺 [SSTV] leader: rozptyl 38 Hz, kolísání 2.0× → filtr 750 Hz
+2026-12-02 23:12:29.235 dec[1670:8319] 📷 [mřížka] START Scottie 1 (256 řádků, řádek 428.22 ms), kotva VIS/sync na 128.988 s
+2026-12-02 23:12:29.242 dec[1670:8319] 📷 [mřížka] Scottie 1: kotva z 14 synců, posun -0.25 ms, shoda 1.00, řádek byl 13 → překresluji
+2026-12-02 23:12:29.249 dec[1670:8319] 📷 [rytmus] mód Scottie 1 sedí (24 z 24 rozestupů)
+2026-12-02 23:12:29.395 dec[1670:8319] 📷 [mřížka] Scottie 1: oprava +4.06 ms na řádku 193 POTLAČENA (nakresleno 82.7 s, oprav 0)
+2026-12-02 23:12:29.396 dec[1670:8319] 📷 [mřížka] Scottie 1: posun vpřed #1 na řádku 195 o +4.13 ms (+10 px) — zbytek obrazu se srovná
+2026-12-02 23:12:29.461 dec[1670:8319] 📷 [mřížka] Scottie 1: závěrečná mřížka z 173 synců, perioda 428.2598 ms → překresluji
+2026-12-02 23:12:29.477 dec[1670:8319] 📷 [mřížka] Scottie 1 hotovo: řádků 256, perioda 428.2598 ms (nominál 428.2200, odchylka +0.0093 %), bodů ve fitu 241, synců 322, velkých oprav 0
+2026-12-02 23:12:30.660 dec[1670:8319] 📷 [VIS] přijat kód 60 (13 z 13 hlasů, druhý 0), jistota tónů -1.00, offset +4 Hz
+2026-12-02 23:12:30.661 dec[1670:8319] 📺 [SSTV] filtr 750 Hz
+2026-12-02 23:12:30.661 dec[1670:8319] 📺 [SSTV] leader: rozptyl 33 Hz, kolísání 1.7× → filtr 750 Hz
+2026-12-02 23:12:30.661 dec[1670:8319] 📷 [mřížka] START Scottie 1 (256 řádků, řádek 428.22 ms), kotva VIS/sync na 11.998 s
+2026-12-02 23:12:30.667 dec[1670:8319] 📷 [mřížka] Scottie 1: kotva z 14 synců, posun -0.41 ms, shoda 1.00, řádek byl 13 → překresluji
+2026-12-02 23:12:30.670 dec[1670:8319] 📷 [mřížka] Scottie 1: oprava +4.31 ms na řádku 20 POTLAČENA (nakresleno 8.6 s, oprav 0)
+2026-12-02 23:12:30.672 dec[1670:8319] 📷 [rytmus] mód Scottie 1 sedí (24 z 24 rozestupů)
+2026-12-02 23:12:30.672 dec[1670:8319] 📷 [mřížka] Scottie 1: velká oprava fáze #1 na řádku 25, posun +5.82 ms (+13 px) → překresluji
+2026-12-02 23:12:30.942 dec[1670:8319] 📷 [mřížka] Scottie 1: závěrečná mřížka z 237 synců, perioda 428.2193 ms → překresluji
+2026-12-02 23:12:30.966 dec[1670:8319] 📷 [mřížka] Scottie 1 hotovo: řádků 256, perioda 428.2193 ms (nominál 428.2200, odchylka -0.0002 %), bodů ve fitu 243, synců 276, velkých oprav 1
+2026-12-02 23:12:31.673 dec[1670:8319] 📷 [VIS] přijat kód 60 (10 z 13 hlasů, druhý 0), jistota tónů 0.84, offset +4 Hz
+2026-12-02 23:12:31.674 dec[1670:8319] 📺 [SSTV] leader: rozptyl 39 Hz, kolísání 1.7× → filtr 750 Hz
+2026-12-02 23:12:31.674 dec[1670:8319] 📷 [mřížka] START Scottie 1 (256 řádků, řádek 428.22 ms), kotva VIS/sync na 124.988 s
+2026-12-02 23:12:31.686 dec[1670:8319] 📷 [mřížka] Scottie 1: kotva z 13 synců, posun -0.03 ms, shoda 1.00, řádek byl 12 → překresluji
+2026-12-02 23:12:31.697 dec[1670:8319] 📷 [rytmus] mód Scottie 1 sedí (24 z 24 rozestupů)
+2026-12-02 23:12:31.909 dec[1670:8319] 📷 [mřížka] Scottie 1: oprava +5.07 ms na řádku 193 POTLAČENA (nakresleno 82.7 s, oprav 0)
+2026-12-02 23:12:31.910 dec[1670:8319] 📷 [mřížka] Scottie 1: posun vpřed #1 na řádku 195 o +5.14 ms (+12 px) — zbytek obrazu se srovná
+2026-12-02 23:12:32.015 dec[1670:8319] 📷 [mřížka] Scottie 1: závěrečná mřížka z 168 synců, perioda 428.2604 ms → překresluji
+2026-12-02 23:12:32.037 dec[1670:8319] 📷 [mřížka] Scottie 1 hotovo: řádků 256, perioda 428.2604 ms (nominál 428.2200, odchylka +0.0094 %), bodů ve fitu 242, synců 325, velkých oprav 0
+2026-12-02 23:12:32.690 dec[1670:8327] 📷 [FSK ID] G4VRT (LSB napřed)

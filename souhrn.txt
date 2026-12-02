@@ -1,0 +1,21 @@
+k1_1504_s_dalsi_hlavickou: mód Scottie 1 v 11.91 s
+k1_1504_s_dalsi_hlavickou: hotovo v 121.63 s, řádků 256/256
+k1_1504_s_dalsi_hlavickou: mód Scottie 1 v 132.73 s
+k1_1504_s_dalsi_hlavickou_1: hotovo v 137.72 s, řádků 18/256
+k1_1504_s_dalsi_hlavickou: ČAS 1.44 s na 137.7 s zvuku (96× rychleji než reálný čas)
+k2_dva_obrazy_mezera27s: mód Scottie 1 v 11.91 s
+k2_dva_obrazy_mezera27s: hotovo v 121.63 s, řádků 256/256
+k2_dva_obrazy_mezera27s: mód Scottie 1 v 149.61 s
+k2_dva_obrazy_mezera27s_1: hotovo v 259.32 s, řádků 256/256
+k2_dva_obrazy_mezera27s: ČAS 3.25 s na 275.4 s zvuku (85× rychleji než reálný čas)
+k3_dva_obrazy_mezera6s: mód Scottie 1 v 11.91 s
+k3_dva_obrazy_mezera6s: hotovo v 121.63 s, řádků 256/256
+k3_dva_obrazy_mezera6s: mód Scottie 1 v 128.92 s
+k3_dva_obrazy_mezera6s_1: hotovo v 238.63 s, řádků 256/256
+k3_dva_obrazy_mezera6s: ČAS 2.89 s na 254.7 s zvuku (88× rychleji než reálný čas)
+k4_dva_obrazy_mezera2s: mód Scottie 1 v 11.91 s
+k4_dva_obrazy_mezera2s: hotovo v 121.63 s, řádků 256/256
+k4_dva_obrazy_mezera2s: mód Scottie 1 v 124.92 s
+k4_dva_obrazy_mezera2s_1: hotovo v 234.64 s, řádků 256/256
+k4_dva_obrazy_mezera2s: ČAS 2.70 s na 250.7 s zvuku (93× rychleji než reálný čas)
+CELKEM: 10.3 s výpočtu na 918 s zvuku = 89.4× reálný čas
