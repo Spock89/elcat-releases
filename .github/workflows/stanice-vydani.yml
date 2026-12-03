@@ -1,0 +1,94 @@
+# Vydání ELCAT stanice pro Raspberry Pi (64bitové DietPi / Raspberry Pi OS).
+#
+# Přeloží program na ARM64, ověří ho testem a zveřejní jako vydání se
+# stálou značkou „stanice“ (každé nové vydání to předchozí nahradí), takže
+# instalace i aktualizace na Pi je pořád stejný příkaz:
+#
+#   curl -fsSL https://github.com/Spock89/elcat-releases/releases/download/stanice/instalovat-stanice.sh | sudo bash
+#
+# Vydání stanice NIKDY není „latest“ — to patří aplikaci ELCAT (aktualizace).
+name: Vydání stanice
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Commit zdroje (celé SHA)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  sestavit:
+    runs-on: ubuntu-24.04-arm
+    container: swift:6.1-jammy
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Spock89/elcat
+          token: ${{ secrets.SOURCE_TOKEN }}
+          ref: ${{ inputs.ref }}
+          path: src
+      - name: Přeložit a otestovat
+        run: |
+          apt-get update -qq && apt-get install -y -qq libasound2-dev pkg-config curl python3 > /dev/null
+          cd src/stanice
+          swift build -c release --static-swift-stdlib 2>&1 | grep -E "error:|Build complete" | tail -20
+          B=.build/release/elcat-stanice
+          test -x $B
+          bash ./test-web.sh "$B" > /tmp/test.txt 2>&1 || { tail -30 /tmp/test.txt; exit 1; }
+          tail -3 /tmp/test.txt
+      - name: Zabalit
+        run: |
+          cd src/stanice
+          mkdir -p /tmp/out/elcat-stanice
+          strip -o /tmp/out/elcat-stanice/elcat-stanice .build/release/elcat-stanice
+          cp instalace/instalovat.sh instalace/elcat-stanice.service instalace/elcat-stanice-avahi.service \
+             instalace/elcat-stanice.conf /tmp/out/elcat-stanice/
+          chmod 755 /tmp/out/elcat-stanice/elcat-stanice /tmp/out/elcat-stanice/instalovat.sh
+          /tmp/out/elcat-stanice/elcat-stanice --verze | tee /tmp/out/verze.txt
+          tar -czf /tmp/out/elcat-stanice-arm64.tar.gz -C /tmp/out elcat-stanice
+          cp instalace/instalovat-stanice.sh /tmp/out/
+          ls -la /tmp/out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stanice
+          path: |
+            /tmp/out/elcat-stanice-arm64.tar.gz
+            /tmp/out/instalovat-stanice.sh
+            /tmp/out/verze.txt
+          retention-days: 1
+
+  vydat:
+    needs: sestavit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: stanice
+          path: out
+      - name: Zveřejnit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
+        run: |
+          V=$(cat out/verze.txt)
+          gh release delete stanice -R "$R" --yes --cleanup-tag 2>/dev/null || true
+          sleep 3
+          cat > notes.md <<N
+          Program pro Raspberry Pi u rádia (64bitové DietPi nebo Raspberry Pi OS). ELCAT se k němu připojí po síti jako ke stanici u rádia.
+
+          Instalace i aktualizace (nastavení zůstává):
+
+          \`\`\`
+          curl -fsSL https://github.com/$R/releases/download/stanice/instalovat-stanice.sh | sudo bash
+          \`\`\`
+
+          $V
+          N
+          sed -i 's/^          //' notes.md
+          gh release create stanice -R "$R" --latest=false --title "ELCAT stanice pro Raspberry Pi" \
+            --notes-file notes.md out/elcat-stanice-arm64.tar.gz out/instalovat-stanice.sh
+          echo "Poslední vydání aplikace: $(gh release view -R "$R" --json tagName -q .tagName)"
