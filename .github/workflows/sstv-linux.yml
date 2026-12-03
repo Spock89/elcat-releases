@@ -1,7 +1,6 @@
 # Dekodér SSTV na linuxovém ARM64 (jako Raspberry Pi Zero 2 W): přeloží
 # sstvtest se sdílenými soubory dekodéru a linuxovou náhradou Accelerate,
 # projede nahrávky z větve testdata a změří rychlost proti reálnému času.
-# Obrázky do větve sstv-vysledky-linux (porovnání s Macem: sstv-vysledky).
 name: SSTV Linux
 
 on:
@@ -15,9 +14,6 @@ on:
         description: "Složka ve větvi testdata (prázdné = kořen)"
         required: false
         default: "kontinualni"
-
-permissions:
-  contents: write
 
 jobs:
   arm64:
@@ -55,13 +51,3 @@ jobs:
           mkdir -p out
           ./dec out data/${SLOZKA}/*.wav > out/souhrn.txt 2> out/nslog.txt || true
           cat out/souhrn.txt
-      - name: Obrázky do větve sstv-vysledky-linux
-        run: |
-          cd out
-          git init -q
-          git checkout -q -b sstv-vysledky-linux
-          git config user.name "sstv-test"
-          git config user.email "sstv-test@users.noreply.github.com"
-          git add -A
-          git commit -qm "Výsledky Linux ${{ inputs.ref }}"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" sstv-vysledky-linux
