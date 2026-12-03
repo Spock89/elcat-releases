@@ -50,6 +50,8 @@ jobs:
           echo "Paměť (RSS) za běhu:"; grep -E "VmRSS|VmHWM" /proc/$P/status || true
           wait $P; echo "kód $?"
           cat out.txt
+          echo "=== web a příkaz elcat"
+          bash ./test-web.sh "$B" || echo "TEST WEBU SELHAL"
           echo "=== dekodéry na stanici: nahrávka se dvěma obrazy"
           W=$(ls ../../data/kontinualni/k2*.wav | head -1)
           timeout 120 $B --radio sim --test-wav "$W" --data /tmp/elcat-wav --sekund 60 2>&1 | grep -E "📷|🎙|🗂|⚠" || true
