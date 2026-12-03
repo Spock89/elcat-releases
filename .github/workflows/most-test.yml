@@ -1,0 +1,39 @@
+# Test mostu pro další programy: zvukové zařízení ELCAT (instalace ovladače
+# na runneru a zkouška smyčky) a rozhraní flrig v ELCAT.
+name: Most test
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Commit zdroje (celé SHA)"
+        required: true
+
+jobs:
+  macos:
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Spock89/elcat
+          token: ${{ secrets.SOURCE_TOKEN }}
+          ref: ${{ inputs.ref }}
+          path: src
+      - name: Zvukové zařízení
+        run: |
+          cd src
+          bash ovladac/sestav.sh /tmp/drv
+          codesign -dv "/tmp/drv/ELCAT Audio.driver" 2>&1 | head -5 || true
+          sudo mkdir -p /Library/Audio/Plug-Ins/HAL
+          sudo cp -R "/tmp/drv/ELCAT Audio.driver" /Library/Audio/Plug-Ins/HAL/
+          sudo killall -9 coreaudiod || true
+          sleep 8
+          system_profiler SPAudioDataType | grep -A6 -i elcat || echo "(v přehledu zvuku není)"
+          swiftc -O ovladac/test-smycka.swift -o /tmp/smycka
+          /tmp/smycka
+      - name: ELCAT a flrig
+        if: ${{ hashFiles('src/nastroje/test-most.sh') != '' }}
+        run: |
+          cd src
+          bash nastroje/test-most.sh
