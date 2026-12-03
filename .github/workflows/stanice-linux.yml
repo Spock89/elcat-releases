@@ -55,16 +55,3 @@ jobs:
           timeout 120 $B --radio sim --test-wav "$W" --data /tmp/elcat-wav --sekund 60 2>&1 | grep -E "📷|🎙|🗂|⚠" || true
           ls -la /tmp/elcat-wav/sstv/ || true
           cat /tmp/elcat-wav/sstv/posledni.json || true
-      - name: Zabalit pro Raspberry Pi
-        run: |
-          mkdir -p balik/elcat-stanice
-          strip -o balik/elcat-stanice/elcat-stanice src/stanice/.build/release/elcat-stanice
-          cp src/stanice/instalace/* balik/elcat-stanice/
-          cp src/stanice/NAVOD.md balik/elcat-stanice/
-          chmod +x balik/elcat-stanice/instalovat.sh balik/elcat-stanice/elcat-stanice
-          cd balik && tar czf elcat-stanice-arm64.tar.gz elcat-stanice && ls -la
-      - uses: actions/upload-artifact@v4
-        with:
-          name: elcat-stanice-arm64
-          path: balik/elcat-stanice-arm64.tar.gz
-          retention-days: 30
