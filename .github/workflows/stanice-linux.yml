@@ -33,7 +33,7 @@ jobs:
           path: data
       - name: Přeložit
         run: |
-          apt-get update -qq && apt-get install -y -qq libasound2-dev pkg-config > /dev/null
+          apt-get update -qq && apt-get install -y -qq libasound2-dev pkg-config curl > /dev/null
           cd src/stanice
           swift --version
           swift build -c release --static-swift-stdlib 2>&1 | grep -v "^\[" | tail -150
