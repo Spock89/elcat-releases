@@ -47,6 +47,11 @@ jobs:
           strip -o /tmp/out/elcat-stanice/elcat-stanice .build/release/elcat-stanice
           cp instalace/instalovat.sh instalace/elcat-stanice.service instalace/elcat-stanice-avahi.service \
              instalace/elcat-stanice.conf /tmp/out/elcat-stanice/
+          # Automatická aktualizace (skript + služby systemd), od stanice 1.2.0.
+          for f in instalace/elcat-aktualizace instalace/elcat-aktualizace.service \
+                   instalace/elcat-aktualizace.timer instalace/elcat-aktualizace.path; do
+            [ -f "$f" ] && cp "$f" /tmp/out/elcat-stanice/
+          done
           chmod 755 /tmp/out/elcat-stanice/elcat-stanice /tmp/out/elcat-stanice/instalovat.sh
           /tmp/out/elcat-stanice/elcat-stanice --verze | tee /tmp/out/verze.txt
           tar -czf /tmp/out/elcat-stanice-arm64.tar.gz -C /tmp/out elcat-stanice
@@ -90,5 +95,5 @@ jobs:
           N
           sed -i 's/^          //' notes.md
           gh release create stanice -R "$R" --latest=false --title "ELCAT stanice pro Raspberry Pi" \
-            --notes-file notes.md out/elcat-stanice-arm64.tar.gz out/instalovat-stanice.sh
+            --notes-file notes.md out/elcat-stanice-arm64.tar.gz out/instalovat-stanice.sh out/verze.txt
           echo "Poslední vydání aplikace: $(gh release view -R "$R" --json tagName -q .tagName)"
