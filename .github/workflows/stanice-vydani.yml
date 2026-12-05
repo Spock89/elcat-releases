@@ -83,7 +83,18 @@ jobs:
           gh release delete stanice -R "$R" --yes --cleanup-tag 2>/dev/null || true
           sleep 3
           cat > notes.md <<N
-          Program pro Raspberry Pi u rádia (64bitové DietPi nebo Raspberry Pi OS). ELCAT se k němu připojí po síti jako ke stanici u rádia.
+          **ELCAT stanice $V**
+
+          ## Česky
+
+          Program pro Raspberry Pi u rádia (64bitové DietPi nebo Raspberry Pi OS, stačí Pi Zero 2 W). ELCAT se k němu připojí po síti – doma přímo, venku přes VPN (např. Tailscale).
+
+          - ovládání rádia a zvuk pro několik klientů najednou, chráněno heslem,
+          - Yaesu FTX-1 a FT-817 vlastními ovladači, ostatní rádia přes Hamlib,
+          - příjem SSTV a APRS podle nastavených kmitočtů a módů,
+          - webová stránka: stav stanice, galerie SSTV obrázků, mapa APRS stanic, nastavení,
+          - integrace [ELCAT pro Home Assistant](https://github.com/Spock89/elcat-ha),
+          - automatické aktualizace v noci (nikdy během vysílání), nebo hned z ELCAT či webu.
 
           Instalace i aktualizace (nastavení zůstává):
 
@@ -91,7 +102,22 @@ jobs:
           curl -fsSL https://github.com/$R/releases/download/stanice/instalovat-stanice.sh | sudo bash
           \`\`\`
 
-          $V
+          ## English
+
+          Program for a Raspberry Pi next to the radio (64-bit DietPi or Raspberry Pi OS, a Pi Zero 2 W is enough). ELCAT connects to it over the network – directly at home, over a VPN (e.g. Tailscale) when away.
+
+          - radio control and audio for several clients at once, password protected,
+          - native drivers for the Yaesu FTX-1 and FT-817, other radios via Hamlib,
+          - SSTV and APRS reception on configured frequencies and modes,
+          - web page: station status, SSTV image gallery, APRS station map, settings,
+          - [ELCAT integration for Home Assistant](https://github.com/Spock89/elcat-ha),
+          - automatic updates at night (never while transmitting), or right away from ELCAT or the web page.
+
+          Install or update (settings are kept):
+
+          \`\`\`
+          curl -fsSL https://github.com/$R/releases/download/stanice/instalovat-stanice.sh | sudo bash
+          \`\`\`
           N
           sed -i 's/^          //' notes.md
           gh release create stanice -R "$R" --latest=false --title "ELCAT stanice pro Raspberry Pi" \
