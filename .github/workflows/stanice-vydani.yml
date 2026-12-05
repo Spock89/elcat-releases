@@ -83,7 +83,7 @@ jobs:
           gh release delete stanice -R "$R" --yes --cleanup-tag 2>/dev/null || true
           sleep 3
           cat > notes.md <<N
-          **ELCAT stanice $V**
+          **$V**
 
           ## Česky
 
