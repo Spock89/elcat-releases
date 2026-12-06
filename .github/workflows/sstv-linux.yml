@@ -56,14 +56,10 @@ jobs:
             [ "$t" = out/souhrn.txt ] || [ "$t" = out/nslog.txt ] && continue
             echo "--- $t"; grep -E "KROKY|ZÁVĚR|POSUNVPŘED|# HOTOVO" "$t" | tail -8 || true
           done
-      - name: Výsledky do soukromé větve
+      - name: Výsledky (artefakt na 1 den)
         if: always()
-        run: |
-          cd out
-          git init -q
-          git checkout -q -b sstv-vysledky-linux
-          git config user.name "sstv-test"
-          git config user.email "sstv-test@users.noreply.github.com"
-          git add -A
-          git commit -qm "Výsledky ${{ inputs.ref }}"
-          git push -q -f "https://x-access-token:${{ secrets.SOURCE_TOKEN }}@github.com/Spock89/elcat.git" sstv-vysledky-linux
+        uses: actions/upload-artifact@v4
+        with:
+          name: sstv-linux-vysledky
+          path: out
+          retention-days: 1
