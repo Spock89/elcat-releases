@@ -1,0 +1,38 @@
+# Ověření ELCAT skeneru pro Raspberry Pi: přeloží program ze soukromého
+# zdroje na ARM64 (jako Pi Zero 2 W) a spustí smoke test survey bez hardwaru.
+name: Skener Linux
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Commit nebo větev zdroje"
+        required: true
+        default: "skener"
+
+jobs:
+  arm64:
+    runs-on: ubuntu-24.04-arm
+    container: swift:6.1-jammy
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Spock89/elcat
+          token: ${{ secrets.SOURCE_TOKEN }}
+          ref: ${{ inputs.ref }}
+          path: src
+      - name: Přeložit
+        run: |
+          apt-get update -qq && apt-get install -y -qq librtlsdr-dev pkg-config > /dev/null
+          cd src/skener
+          swift --version
+          swift build -c release --static-swift-stdlib 2>&1 | grep -v "^\[" | tail -200
+      - name: Smoke test (syntetické IQ, bez donglu)
+        run: |
+          cd src/skener
+          B=.build/release/elcat-skener
+          ls -la $B
+          strip -o /tmp/elcat-skener $B && ls -la /tmp/elcat-skener
+          ldd $B || true
+          $B --test
