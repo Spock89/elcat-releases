@@ -49,7 +49,8 @@ jobs:
              instalace/elcat-stanice.conf /tmp/out/elcat-stanice/
           # Automatická aktualizace (skript + služby systemd), od stanice 1.2.0.
           for f in instalace/elcat-aktualizace instalace/elcat-aktualizace.service \
-                   instalace/elcat-aktualizace.timer instalace/elcat-aktualizace.path; do
+                   instalace/elcat-aktualizace.timer instalace/elcat-aktualizace.path \
+                   instalace/elcat-obnov-usb instalace/elcat-obnov-usb.service instalace/elcat-obnov-usb.path; do
             [ -f "$f" ] && cp "$f" /tmp/out/elcat-stanice/
           done
           chmod 755 /tmp/out/elcat-stanice/elcat-stanice /tmp/out/elcat-stanice/instalovat.sh
