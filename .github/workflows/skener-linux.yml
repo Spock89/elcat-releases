@@ -36,3 +36,4 @@ jobs:
           strip -o /tmp/elcat-skener $B && ls -la /tmp/elcat-skener
           ldd $B || true
           $B --test
+          $B --test-demod
