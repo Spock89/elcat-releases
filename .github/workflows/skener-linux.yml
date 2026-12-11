@@ -40,3 +40,4 @@ jobs:
           $B --test-kanal
           $B --test-nahravka
           $B --demo 2
+          $B --test-server
