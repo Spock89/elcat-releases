@@ -39,3 +39,4 @@ jobs:
           $B --test-demod
           $B --test-kanal
           $B --test-nahravka
+          $B --demo 2
