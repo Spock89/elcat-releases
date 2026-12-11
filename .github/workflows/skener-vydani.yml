@@ -1,0 +1,76 @@
+# Vydání ELCAT skeneru pro Raspberry Pi (ARM64, DietPi / Raspberry Pi OS).
+# Přeloží, ověří smoke testy a zveřejní binárku + instalační soubory pod
+# stálou značkou „skener". Stažení binárky na Pi:
+#   curl -fsSL https://github.com/Spock89/elcat-releases/releases/download/skener/elcat-skener-arm64.tar.gz | tar -xz
+name: Vydání skeneru
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Commit nebo větev zdroje"
+        required: true
+        default: "skener"
+
+permissions:
+  contents: write
+
+jobs:
+  sestavit:
+    runs-on: ubuntu-24.04-arm
+    container: swift:6.1-jammy
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Spock89/elcat
+          token: ${{ secrets.SOURCE_TOKEN }}
+          ref: ${{ inputs.ref }}
+          path: src
+      - name: Přeložit a otestovat
+        run: |
+          apt-get update -qq && apt-get install -y -qq librtlsdr-dev pkg-config opus-tools > /dev/null
+          cd src/skener
+          swift build -c release --static-swift-stdlib 2>&1 | grep -E "error:|Build complete" | tail -20
+          B=.build/release/elcat-skener
+          test -x $B
+          $B --test && $B --test-demod && $B --test-nahravka
+      - name: Zabalit
+        run: |
+          cd src/skener
+          mkdir -p /tmp/out/elcat-skener
+          strip -o /tmp/out/elcat-skener/elcat-skener .build/release/elcat-skener
+          cp instalace/instalovat.sh instalace/elcat-skener.service instalace/99-rtlsdr.rules \
+             instalace/blacklist-dvb.conf /tmp/out/elcat-skener/
+          chmod 755 /tmp/out/elcat-skener/elcat-skener /tmp/out/elcat-skener/instalovat.sh
+          /tmp/out/elcat-skener/elcat-skener --verze | tee /tmp/out/verze.txt
+          tar -czf /tmp/out/elcat-skener-arm64.tar.gz -C /tmp/out elcat-skener
+          ls -la /tmp/out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: skener
+          path: |
+            /tmp/out/elcat-skener-arm64.tar.gz
+            /tmp/out/verze.txt
+          retention-days: 1
+
+  vydat:
+    needs: sestavit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: skener
+          path: out
+      - name: Zveřejnit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
+        run: |
+          V=$(cat out/verze.txt)
+          gh release delete skener -R "$R" --yes --cleanup-tag 2>/dev/null || true
+          sleep 3
+          printf '**%s**\n\nKostra skeneru TETRA/DMR + AM/FM pro Raspberry Pi. Vývojové vydání.\n' "$V" > notes.md
+          gh release create skener -R "$R" --latest=false --prerelease \
+            --title "ELCAT skener pro Raspberry Pi (vývoj)" \
+            --notes-file notes.md out/elcat-skener-arm64.tar.gz out/verze.txt
