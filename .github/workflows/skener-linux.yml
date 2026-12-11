@@ -37,4 +37,5 @@ jobs:
           ldd $B || true
           $B --test
           $B --test-demod
+          $B --test-kanal
           $B --test-nahravka
