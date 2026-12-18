@@ -1,0 +1,13 @@
+ML180_cisty: mód ML180 v 2.14 s
+ML180_cisty: hotovo v 182.35 s, řádků 496/496
+ML180_cisty: ČAS 2.73 s na 183.4 s zvuku (67× rychleji než reálný čas)
+MP73_cisty: mód MP73 v 2.14 s
+MP73_cisty: hotovo v 75.09 s, řádků 256/256
+MP73_cisty: ČAS 1.21 s na 76.1 s zvuku (63× rychleji než reálný čas)
+MR115_sum20dB: mód MR115 v 2.14 s
+MR115_sum20dB: hotovo v 117.42 s, řádků 256/256
+MR115_sum20dB: ČAS 1.30 s na 118.4 s zvuku (91× rychleji než reálný čas)
+MR73_sum25dB_plus30Hz_plus300ppm: mód MR73 v 2.14 s
+MR73_sum25dB_plus30Hz_plus300ppm: hotovo v 75.46 s, řádků 256/256
+MR73_sum25dB_plus30Hz_plus300ppm: ČAS 1.18 s na 76.5 s zvuku (65× rychleji než reálný čas)
+CELKEM: 6.4 s výpočtu na 454 s zvuku = 70.8× reálný čas

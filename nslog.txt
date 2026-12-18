@@ -1,0 +1,40 @@
+2026-12-18 09:37:15.793 dec[1801:8821] 📷 [VIS] přijat kód 65669 (11 z 13 hlasů, druhý 0), jistota tónů 0.95, offset +0 Hz
+2026-12-18 09:37:15.794 dec[1801:8821] 📺 [SSTV] filtr 1250 Hz
+2026-12-18 09:37:15.794 dec[1801:8821] 📺 [SSTV] leader: rozptyl 0 Hz, kolísání 1.2× → filtr 1250 Hz
+2026-12-18 09:37:15.794 dec[1801:8821] 📷 [mřížka] START ML180 (496 řádků, řádek 363.30 ms), kotva VIS/sync na 2.151 s
+2026-12-18 09:37:15.805 dec[1801:8821] 📷 [mřížka] ML180: kotva z 13 synců, posun +0.07 ms, shoda 1.00, řádek byl 12 → překresluji
+2026-12-18 09:37:15.817 dec[1801:8821] 📷 [rytmus] mód ML180 sedí (24 z 24 rozestupů)
+2026-12-18 09:37:17.414 dec[1801:8821] 📷 [mřížka] ML180: závěrečná mřížka z 495 synců, perioda 363.3107 ms → překresluji
+2026-12-18 09:37:17.506 dec[1801:8821] 📷 [mřížka] ML180 hotovo: řádků 496, perioda 363.3107 ms (nominál 363.3000, odchylka +0.0029 %), bodů ve fitu 400, synců 525, velkých oprav 0
+2026-12-18 09:37:17.543 dec[1801:8821] 📷 [mřížka] ML180: závěrečná mřížka z 495 synců, perioda 363.3107 ms → překresluji
+2026-12-18 09:37:17.643 dec[1801:8821] 📷 [mřížka] ML180 hotovo: řádků 496, perioda 363.3107 ms (nominál 363.3000, odchylka +0.0029 %), bodů ve fitu 400, synců 525, velkých oprav 0
+2026-12-18 09:37:18.589 dec[1801:8821] 📷 [VIS] přijat kód 65573 (11 z 13 hlasů, druhý 0), jistota tónů 0.95, offset +0 Hz
+2026-12-18 09:37:18.589 dec[1801:8821] 📺 [SSTV] filtr 1250 Hz
+2026-12-18 09:37:18.589 dec[1801:8821] 📺 [SSTV] leader: rozptyl 0 Hz, kolísání 1.2× → filtr 1250 Hz
+2026-12-18 09:37:18.589 dec[1801:8821] 📷 [mřížka] START MP73 (256 řádků, řádek 570.00 ms), kotva VIS/sync na 2.151 s
+2026-12-18 09:37:18.606 dec[1801:8821] 📷 [mřížka] MP73: kotva z 14 synců, posun +0.02 ms, shoda 1.00, řádek byl 26 → překresluji
+2026-12-18 09:37:18.618 dec[1801:8821] 📷 [rytmus] mód MP73 sedí (24 z 24 rozestupů)
+2026-12-18 09:37:18.865 dec[1801:8821] 📷 [mřížka] MP73: závěrečná mřížka z 127 synců, perioda 570.0002 ms → překresluji
+2026-12-18 09:37:18.881 dec[1801:8821] 📷 [mřížka] MP73 hotovo: řádků 256, perioda 570.0002 ms (nominál 570.0000, odchylka +0.0000 %), bodů ve fitu 127, synců 136, velkých oprav 0
+2026-12-18 09:37:18.889 dec[1801:8821] 📷 [mřížka] MP73: závěrečná mřížka z 127 synců, perioda 570.0002 ms → překresluji
+2026-12-18 09:37:18.907 dec[1801:8821] 📷 [mřížka] MP73 hotovo: řádků 256, perioda 570.0002 ms (nominál 570.0000, odchylka +0.0000 %), bodů ve fitu 127, synců 136, velkých oprav 0
+2026-12-18 09:37:19.794 dec[1801:8821] 📷 [VIS] přijat kód 65609 (11 z 13 hlasů, druhý 0), jistota tónů 0.95, offset +0 Hz
+2026-12-18 09:37:19.794 dec[1801:8821] 📺 [SSTV] filtr 1000 Hz
+2026-12-18 09:37:19.794 dec[1801:8821] 📺 [SSTV] leader: rozptyl 7 Hz, kolísání 1.2× → filtr 1000 Hz
+2026-12-18 09:37:19.794 dec[1801:8821] 📷 [mřížka] START MR115 (256 řádků, řádek 450.30 ms), kotva VIS/sync na 2.151 s
+2026-12-18 09:37:19.806 dec[1801:8821] 📷 [mřížka] MR115: kotva z 14 synců, posun -0.03 ms, shoda 1.00, řádek byl 13 → překresluji
+2026-12-18 09:37:19.823 dec[1801:8821] 📷 [rytmus] mód MR115 sedí (24 z 24 rozestupů)
+2026-12-18 09:37:20.185 dec[1801:8821] 📷 [mřížka] MR115: závěrečná mřížka z 255 synců, perioda 450.2950 ms → překresluji
+2026-12-18 09:37:20.210 dec[1801:8821] 📷 [mřížka] MR115 hotovo: řádků 256, perioda 450.2950 ms (nominál 450.3000, odchylka -0.0011 %), bodů ve fitu 255, synců 272, velkých oprav 0
+2026-12-18 09:37:20.228 dec[1801:8821] 📷 [mřížka] MR115: závěrečná mřížka z 255 synců, perioda 450.2950 ms → překresluji
+2026-12-18 09:37:20.255 dec[1801:8821] 📷 [mřížka] MR115 hotovo: řádků 256, perioda 450.2950 ms (nominál 450.3000, odchylka -0.0011 %), bodů ve fitu 255, synců 272, velkých oprav 0
+2026-12-18 09:37:21.137 dec[1801:8821] 📷 [VIS] přijat kód 65605 (11 z 13 hlasů, druhý 0), jistota tónů 0.95, offset -30 Hz
+2026-12-18 09:37:21.137 dec[1801:8821] 📺 [SSTV] filtr 1250 Hz
+2026-12-18 09:37:21.137 dec[1801:8821] 📺 [SSTV] leader: rozptyl 4 Hz, kolísání 1.2× → filtr 1250 Hz
+2026-12-18 09:37:21.137 dec[1801:8821] 📷 [mřížka] START MR73 (256 řádků, řádek 286.30 ms), kotva VIS/sync na 2.151 s
+2026-12-18 09:37:21.142 dec[1801:8821] 📷 [mřížka] MR73: kotva z 13 synců, posun +0.55 ms, shoda 1.00, řádek byl 13 → překresluji
+2026-12-18 09:37:21.148 dec[1801:8821] 📷 [rytmus] mód MR73 sedí (24 z 24 rozestupů)
+2026-12-18 09:37:21.420 dec[1801:8821] 📷 [mřížka] MR73: závěrečná mřížka z 255 synců, perioda 286.3897 ms → překresluji
+2026-12-18 09:37:21.443 dec[1801:8821] 📷 [mřížka] MR73 hotovo: řádků 256, perioda 286.3897 ms (nominál 286.3000, odchylka +0.0313 %), bodů ve fitu 255, synců 255, velkých oprav 0
+2026-12-18 09:37:21.451 dec[1801:8821] 📷 [mřížka] MR73: závěrečná mřížka z 255 synců, perioda 286.3897 ms → překresluji
+2026-12-18 09:37:21.469 dec[1801:8821] 📷 [mřížka] MR73 hotovo: řádků 256, perioda 286.3897 ms (nominál 286.3000, odchylka +0.0313 %), bodů ve fitu 255, synců 255, velkých oprav 0
