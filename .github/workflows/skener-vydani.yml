@@ -42,6 +42,12 @@ jobs:
           strip -o /tmp/out/elcat-skener/elcat-skener .build/release/elcat-skener
           cp instalace/instalovat.sh instalace/elcat-skener.service instalace/99-rtlsdr.rules \
              instalace/blacklist-dvb.conf /tmp/out/elcat-skener/
+          # DAB+ přes Pluto: náhradní knihovna donglu pro dekodér fn-dab (zdroják ve skeneru).
+          if [ -f dab-pluto/rtlsdr_nahrada.c ]; then
+            clang -shared -fPIC -O2 -fvisibility=hidden -o /tmp/out/elcat-skener/librtlsdr-pluto.so \
+              dab-pluto/rtlsdr_nahrada.c -lpthread
+            test "$(nm -D --defined-only /tmp/out/elcat-skener/librtlsdr-pluto.so | grep -c ' rtlsdr_')" -ge 30
+          fi
           chmod 755 /tmp/out/elcat-skener/elcat-skener /tmp/out/elcat-skener/instalovat.sh
           /tmp/out/elcat-skener/elcat-skener --verze | tee /tmp/out/verze.txt
           tar -czf /tmp/out/elcat-skener-arm64.tar.gz -C /tmp/out elcat-skener
